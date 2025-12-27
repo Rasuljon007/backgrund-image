@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Travel Poster</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url("https://applescoop.org/image/wallpapers/mac/snowy-mountain-scenery-2k-wallpaper-golden-hour-sunset-on-mountain-14-11-2024-1731623834-hd-wallpaper.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+      }
+
+      h1 {
+        background-color: rgba(0, 0, 0, 0.6);
+        padding: 20px;
+      }
+
+      .info {
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 70%;
+        margin: 20px auto;
+        padding: 20px;
+      }
+      th {
+        background-color: #ff9933;
+        color: white;
+        padding: 10px;
+      }
+
+      td {
+        padding: 10px;
+        text-align: center;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid black;
+      }
+
+      form {
+        background-color: rgba(255, 255, 255, 0.9);
+        color: black;
+        width: 70%;
+        margin: 20px auto;
+        padding: 20px;
+      }
+
+      button {
+        background-color: #ff9933;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Explore the World</h1>
+
+    <div class="info">
+      <h2>Why Travel With Us?</h2>
+      <p>Discover the most beautiful places around the world.</p>
+      <p>Comfortable trips with professional guides.</p>
+    </div>
+
+    <div class="info">
+      <h2>Travel Plans</h2>
+      <table>
+        <tr>
+          <th>Destination</th>
+          <th>Days</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Paris</td>
+          <td>5</td>
+          <td>$1200</td>
+        </tr>
+        <tr>
+          <td>Dubai</td>
+          <td>4</td>
+          <td>$900</td>
+        </tr>
+        <tr>
+          <td>Maldives</td>
+          <td>6</td>
+          <td>$1800</td>
+        </tr>
+      </table>
+    </div>
+
+    <form>
+      <h2>Book Your Trip</h2>
+
+      <p>Name:</p>
+      <input type="text" />
+
+      <p>Email:</p>
+      <input type="email" />
+
+      <p>Destination:</p>
+      <select>
+        <option>Paris</option>
+        <option>Dubai</option>
+        <option>Maldives</option>
+      </select>
+
+      <br /><br />
+      <button type="submit">Send</button>
+    </form>
+  </body>
+  <script>
+    document.addEventListener("contextmenu", (e) => e.preventDefault());
+  </script>
+</html>
